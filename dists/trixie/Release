@@ -1,34 +1,28 @@
 Origin: miOS GNU/Linux
 Label: miOS Official Repository
 Codename: trixie
-Date: Tue, 24 Nov 2026 00:33:58 UTC
+Date: Mon, 07 Dec 2026 15:16:30 UTC
 Architectures: amd64 arm64
 Components: main
 Description: Repositorio oficial de miOS GNU/Linux (Base Debian 13 Trixie)
 MD5Sum:
- 0f9920458f9ef6275f86f48890f79af4 11544 main/binary-amd64/Packages
- 6b3cd94dbba0b3c05d5146172b76c6d2 4495 main/binary-amd64/Packages.gz
+ e7da305b77b8c1ef6deedee4b59a0047 11544 main/binary-amd64/Packages
+ 680c43c25285e0c5f1c38ee5aa207b8b 4498 main/binary-amd64/Packages.gz
  6ef567890716765c4855a45d12804a31 166 main/binary-amd64/Release
  bc574657bc964271186e83a5ba09f3f9 3794 main/binary-arm64/Packages
  440149a99cbb827c1cd95033edf023d1 1602 main/binary-arm64/Packages.gz
  64ac2f410b067adde4960acc64370c7c 166 main/binary-arm64/Release
- eed426caa1226dd78d31b6c69b04d743 1924 main/dep11/Components-amd64.yml.gz
- 9adea7ff254ffc1bddcfa230cf28af8e 97183 main/dep11/icons-128x128.tar.gz
 SHA1:
- 0b2c454ee17d8ab275339ffd087486211a078c5e 11544 main/binary-amd64/Packages
- 76514beb48b1d64140930f9607a5b623a7b173c9 4495 main/binary-amd64/Packages.gz
+ b63a6d002819b3fe2428f784ebee5d2610434a00 11544 main/binary-amd64/Packages
+ 0fae48dda53337217d347adfd53ef86255fad213 4498 main/binary-amd64/Packages.gz
  60c81114dc754927422d5aad4050ffd7d8b29222 166 main/binary-amd64/Release
  a119a532e25b287b2c54b83773270485e548d40e 3794 main/binary-arm64/Packages
  0b534906c333f9a7d6658f33a59e8608bc78062f 1602 main/binary-arm64/Packages.gz
  430365e4ebacc870ae72ae935bdb5aa2883707d4 166 main/binary-arm64/Release
- 4588d91c7b98ae7740f09b9caab7571a68fbc5f3 1924 main/dep11/Components-amd64.yml.gz
- f283d8bdf85a16de6bdf6632188a6445b66ec8be 97183 main/dep11/icons-128x128.tar.gz
 SHA256:
- 5881d6da3aec99cc6d4c3d92170641d323ae1209b9510906a921984fb022c026 11544 main/binary-amd64/Packages
- ec4f1a667489c5a01f0de3ad786c8f6db72c1f9d1fd98db69db6cdcf89904508 4495 main/binary-amd64/Packages.gz
+ 3880c1de05a38374c3fdfa5b9c97f7d88f1d2bf98e94188a25baeb17ed851d6e 11544 main/binary-amd64/Packages
+ 3eef72c9c3deecf14c7ab0c4707b88880bdf8d024ef384ceae8a6ac2ede1d55e 4498 main/binary-amd64/Packages.gz
  3e2235923f1afbc3811d99206b65bb05ca99e1a4fa6de701cbbc3caaec7671dd 166 main/binary-amd64/Release
  f2f73884ff19032517c246c0782308058f00649cc412de4bd563d0173aea19ba 3794 main/binary-arm64/Packages
  3dcae799fc1e3e894d5137d2d12b9922faa01d930b0f06d1fd3e97f4ea1206eb 1602 main/binary-arm64/Packages.gz
  e6c0c3b7146c7c817c3bf1ac5884747fc4c4479529848140814d713acdd7016c 166 main/binary-arm64/Release
- 63326a5254b1e693060b96d71eaa4134a0ae03e03108abe80a10b793e8c06403 1924 main/dep11/Components-amd64.yml.gz
- 5762a7998cef590396fc15827fac8c8b16532791fbbddb2c16fade812b5f9bec 97183 main/dep11/icons-128x128.tar.gz
