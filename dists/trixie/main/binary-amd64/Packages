@@ -99,21 +99,21 @@ Description: The LibreWolf browser for privacy, with uBlock and tweaked settings
 
 Package: localsend
 Maintainer: Tienisto <dev.tien.donam@gmail.com>
-Version: 1.18.2+64
+Version: 1.19.0+65
 Architecture: amd64
 Essential: no
 Installed-Size: 30600
 Priority: optional
 Section: x11
-Filename: pool/main/l/localsend/localsend_1.18.2+64_amd64.deb
-Size: 24665458
-SHA256: cc42a4f3eacdcb25ec31f0016b1272acb003145ab30484db8965450e20c72cd2
-SHA1: a22fbc5c01e4f10215e0e15253e91c3769f888ba
-MD5sum: a410fa2d461a583b07dc7994e4207db5
+Filename: pool/main/l/localsend/localsend_1.19.0+65_amd64.deb
+Size: 24632546
+SHA256: f2cc2d1f8a2542799576e4c1cc61ed1f35c6a7dba2f375870e8500eab6fbfe66
+SHA1: d895611052049e0b5ac3d99e9b68cfc540002ac2
+MD5sum: fdbaf2d2211b513cc9ef1b9a08a3243f
 Description: An open source cross-platform alternative to AirDrop
 Homepage: https://localsend.org/
-Depends: libappindicator3-1 | libayatana-appindicator3-1, gir1.2-appindicator3-0.1 | gir1.2-ayatanaappindicator3-0.1, libayatana-ido3-0.4-0, xdg-user-dirs
-Pre-Depends: libc6 (>= 2.31)
+Depends: libayatana-appindicator3-1, libayatana-ido3-0.4-0, libegl1, libgles2, xdg-user-dirs
+Pre-Depends: libc6 (>= 2.34)
 Uploaders: TheGB0077 <gb.lima.dev@gmail.com>
 
 Package: mios-archive-keyring
