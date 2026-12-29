@@ -1,27 +1,27 @@
 Origin: miOS GNU/Linux
 Label: miOS Official Repository
 Codename: trixie
-Date: Tue, 08 Dec 2026 18:35:09 UTC
+Date: Mon, 28 Dec 2026 22:55:22 UTC
 Architectures: amd64 arm64
 Components: main
 Description: Repositorio oficial de miOS GNU/Linux (Base Debian 13 Trixie)
 MD5Sum:
- 5859ded1a92e9503f7c987604f2529e4 11482 main/binary-amd64/Packages
- 773123e064073fb3c98fee98b34c76e5 4483 main/binary-amd64/Packages.gz
+ 605d8f582beb59e10ea14bebb2ec2bf4 11486 main/binary-amd64/Packages
+ f8a41bcdb0f7d8df44224f430dd7ea98 4484 main/binary-amd64/Packages.gz
  6ef567890716765c4855a45d12804a31 166 main/binary-amd64/Release
  bc574657bc964271186e83a5ba09f3f9 3794 main/binary-arm64/Packages
  440149a99cbb827c1cd95033edf023d1 1602 main/binary-arm64/Packages.gz
  64ac2f410b067adde4960acc64370c7c 166 main/binary-arm64/Release
 SHA1:
- 2ccfb533d550b5ce700c826c02ab4acac51d59ca 11482 main/binary-amd64/Packages
- 86c075593beb8de13805f3a5a002c641d61ce958 4483 main/binary-amd64/Packages.gz
+ ab6d5591efe97aa7755dd40c293e544b37659b92 11486 main/binary-amd64/Packages
+ 597f2c77796ce65c69b79be560f5a0a05d696125 4484 main/binary-amd64/Packages.gz
  60c81114dc754927422d5aad4050ffd7d8b29222 166 main/binary-amd64/Release
  a119a532e25b287b2c54b83773270485e548d40e 3794 main/binary-arm64/Packages
  0b534906c333f9a7d6658f33a59e8608bc78062f 1602 main/binary-arm64/Packages.gz
  430365e4ebacc870ae72ae935bdb5aa2883707d4 166 main/binary-arm64/Release
 SHA256:
- e6c32a50e2c8000499968516bbc860d23c24188b6de1af9be7d7979df2f08b23 11482 main/binary-amd64/Packages
- 09be9357224a783b99e5475267aabaaf4ed9b0cf014514ef2c1273f9122b0db9 4483 main/binary-amd64/Packages.gz
+ 91b2f68901e136f726b5c2c5fc4f6459745c42ee02b61441b396076e2b193bfd 11486 main/binary-amd64/Packages
+ cf1c2c7ebe5f52e84fe8ab98e868249621c0d5e29fcaf55e1be767dbf038a3b6 4484 main/binary-amd64/Packages.gz
  3e2235923f1afbc3811d99206b65bb05ca99e1a4fa6de701cbbc3caaec7671dd 166 main/binary-amd64/Release
  f2f73884ff19032517c246c0782308058f00649cc412de4bd563d0173aea19ba 3794 main/binary-arm64/Packages
  3dcae799fc1e3e894d5137d2d12b9922faa01d930b0f06d1fd3e97f4ea1206eb 1602 main/binary-arm64/Packages.gz
