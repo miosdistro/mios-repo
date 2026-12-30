@@ -4,44 +4,44 @@ Hash: SHA512
 Origin: miOS GNU/Linux
 Label: miOS Official Repository
 Codename: trixie
-Date: Mon, 28 Dec 2026 22:55:22 UTC
+Date: Wed, 30 Dec 2026 02:21:27 UTC
 Architectures: amd64 arm64
 Components: main
 Description: Repositorio oficial de miOS GNU/Linux (Base Debian 13 Trixie)
 MD5Sum:
- 605d8f582beb59e10ea14bebb2ec2bf4 11486 main/binary-amd64/Packages
- f8a41bcdb0f7d8df44224f430dd7ea98 4484 main/binary-amd64/Packages.gz
+ ea98a4820a1345aabc57a314a0c2482d 13327 main/binary-amd64/Packages
+ e898eaac30bc2b3210368bd6a27ebd29 5007 main/binary-amd64/Packages.gz
  6ef567890716765c4855a45d12804a31 166 main/binary-amd64/Release
  bc574657bc964271186e83a5ba09f3f9 3794 main/binary-arm64/Packages
  440149a99cbb827c1cd95033edf023d1 1602 main/binary-arm64/Packages.gz
  64ac2f410b067adde4960acc64370c7c 166 main/binary-arm64/Release
 SHA1:
- ab6d5591efe97aa7755dd40c293e544b37659b92 11486 main/binary-amd64/Packages
- 597f2c77796ce65c69b79be560f5a0a05d696125 4484 main/binary-amd64/Packages.gz
+ d0e81396297fb74bf4b17be0cfa5130e7708186e 13327 main/binary-amd64/Packages
+ 3fc6ebfe1a2f4f1fa482c91f5cbe25070e71edc4 5007 main/binary-amd64/Packages.gz
  60c81114dc754927422d5aad4050ffd7d8b29222 166 main/binary-amd64/Release
  a119a532e25b287b2c54b83773270485e548d40e 3794 main/binary-arm64/Packages
  0b534906c333f9a7d6658f33a59e8608bc78062f 1602 main/binary-arm64/Packages.gz
  430365e4ebacc870ae72ae935bdb5aa2883707d4 166 main/binary-arm64/Release
 SHA256:
- 91b2f68901e136f726b5c2c5fc4f6459745c42ee02b61441b396076e2b193bfd 11486 main/binary-amd64/Packages
- cf1c2c7ebe5f52e84fe8ab98e868249621c0d5e29fcaf55e1be767dbf038a3b6 4484 main/binary-amd64/Packages.gz
+ d1eefe2b78ee9c1c81744a4085b8a1dbffe968b828eaaf922fadee3b7a5e07d5 13327 main/binary-amd64/Packages
+ 80c1cc292e8adc3bf643aec1b81080e6e0cfca211f55104d747d6f2178ffd3e3 5007 main/binary-amd64/Packages.gz
  3e2235923f1afbc3811d99206b65bb05ca99e1a4fa6de701cbbc3caaec7671dd 166 main/binary-amd64/Release
  f2f73884ff19032517c246c0782308058f00649cc412de4bd563d0173aea19ba 3794 main/binary-arm64/Packages
  3dcae799fc1e3e894d5137d2d12b9922faa01d930b0f06d1fd3e97f4ea1206eb 1602 main/binary-arm64/Packages.gz
  e6c0c3b7146c7c817c3bf1ac5884747fc4c4479529848140814d713acdd7016c 166 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEX0Dmnt7Byn7cZKkkHX4eNXrv9WkFAmsy6NsACgkQHX4eNXrv
-9WkJrQ/+MVr0TGFcYEPp/QIvUOW9pikjNUrIMoHJOZpMQkqB//a0raBZbipeA8T/
-gNnwsJV1LjmwzHl3QzmBVQfGAPHXxJPjUfTRDK7Xfmpr7+J+z74oGhVZ1gVe/I+T
-9saiC0EoTM1G4piuIL2QD/2WE7Uo7PDgmJd0j0FcRc4TrBJIiKQz07Ub5X1weEJV
-9JLBfa/UKRGUzcO8uy7mBUmefDl9sMwWu+DuTbL2iAzW+9coGz+O9LVcUJBQQmnF
-MJ3Y4DfGyiPiAcnebLKSlsKeaapuPMU0AtEJwvi9U3UljC28CZ7UbXkxwha0JGWl
-3LrJD/OZms/bMoCTnLjeQ6F1wYjaNQkCaTY2IBSG9rpW+xTtYnIl0flzZNSt1y9+
-JcT7aL6EfuLLsowRZca+ZxzVTlZ7znWGaRPpjJQMvaQ1J33/qxIe/gG0GeYjNJhj
-FNClXPzX/mqbDuVizWHnLVOurN+gz9RkP7+SkxiqF+MSmiNauOGDiRH2CVACo8FM
-g3b9JQYeCmMY5AdBgTClHMN9tChdn/sou3IO6GtJdFfvtuv+5nRq4xkj3gRyM9b+
-N8VwhsXJluaATwLvuHfF8wTcpJeSvq8qXSDyAGKwotHTAJIwLGdY3yQJTsEuUdoh
-isjHlW7Sk6cIPqgrQgNO4Lr45G/Tshhjleb8oVHcrLO4QUFIAEU=
-=Y7AJ
+iQIzBAEBCgAdFiEEX0Dmnt7Byn7cZKkkHX4eNXrv9WkFAms0aqgACgkQHX4eNXrv
+9WkyjxAApDnSpLlhPP+qRuL3VwVSRkprhDIvIUgeXcnshXktrv82P0Yg75P5yjIs
+CiBe/z0gs8wwIgzfaIlcaV1Z2/lF6AsTck8Y/iAGn32Elm5A8ff8phkKSiDgBlDQ
+T/o7Bd+x8MHXTud0sYpD9mYkul0R9788c/CZeygNwgGNrxQV8uilaDEnM7mGPGMq
+zptif0CI/evzeA86RyqQGeJz1Wvn21KOl3x/6h3wjUgTnGf5zWblnXTjIj/5xh2/
+iBHyMnTaip2qHsQi4v1RB+kFXRPgsIXDZ6qi0qO22nrNgIffe65r4LCL93/ZPIb4
+LDSo7FYvGURk55+DxCg3bfhIEjPatFX6qQd1aT/Rb9bcK+5qYuuT3DpfcbgZxyv3
+jmEAeeJAdXzFRbG2Q9G3dQnbo3k4UCSr9ajL7bujRDlyJxO6AoN8FXHvFXJ+TZuD
+CWn2aHuvY91PEGY7W1yxL/QDV66FcTPXtc7t3MUNZJlOxDbMK6xhiCt1SWubNGjL
+Lqx0BXVlRW6l9VZC+YdfXUrKTJWNxBDOjXJoqaA871vppTE50F/Yow/gau7iMoDZ
+BrfDJc0Gr26Ld8v/OR29OMsFB9bCL4XMCI+unJDnbFZm5azyk0iTH1noX+74Ne6D
+1xFxBFhh1DBnEAssBRBnFKsIejTbmFXjngGBOpmnEnQUhCq5TuA=
+=N3hN
 -----END PGP SIGNATURE-----
